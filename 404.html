@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahmad Taka has moved to ahmadtaka.com</title>
+<link rel="canonical" href="https://ahmadtaka.com/">
+<meta name="robots" content="noindex, follow">
+<script>
+// Old project pages and files keep their path on the new site; anything else goes to the home page.
+var p = location.pathname;
+var keep = /^\/(page|assets|apps)\//.test(p);
+location.replace("https://ahmadtaka.com" + (keep ? p + location.search + location.hash : "/"));
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://ahmadtaka.com/"></noscript>
+</head>
+<body>
+<p>This site has moved to <a href="https://ahmadtaka.com/">ahmadtaka.com</a>.</p>
+</body>
+</html>
